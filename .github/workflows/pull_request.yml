@@ -13,8 +13,8 @@ jobs:
     uses: swiftlang/github-workflows/.github/workflows/soundness.yml@0.0.19
     with:
       license_header_check_project_name: "SwiftNIO"
-      docs_check_container_image: "swift:6.3"
-      api_breakage_check_container_image: "swift:6.3"
+      docs_check_container_image: "swift:6.4"
+      api_breakage_check_container_image: "swift:6.4"
 
   tests:
     name: Test
@@ -29,11 +29,11 @@ jobs:
       linux_version_overrides: |
         default: -Xswiftc -warnings-as-errors --explicit-target-dependency-import-check error
         nightly-main: --explicit-target-dependency-import-check error
-      linux_swift_versions: '["6.3", "6.4", "nightly-release", "nightly-main"]'
+      linux_swift_versions: '["6.4", "nightly-release", "nightly-main"]'
       linux_static_sdk_versions: '["6.4", "nightly-main"]'
 
       # macOS
-      macos_swift_versions: '["6.3", "6.4"]'
+      macos_swift_versions: '["6.4"]'
       macos_xcode_versions: '["latest-beta"]'
       macos_runner_pool: general
       xcode_scheme: swift-nio-quic-helpers

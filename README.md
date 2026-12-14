@@ -11,7 +11,7 @@ SwiftNIO QUIC Helpers provides types which support the integration of
 
 ### Prerequisites
 
-- [Swift 6.3 and up](https://swift.org/install)
+- [Swift 6.4 and up](https://swift.org/install)
 - macOS 26.0 and up or Linux (Ubuntu 22.04+)
 - Xcode 26.0 and up (Apple platforms only)
 
