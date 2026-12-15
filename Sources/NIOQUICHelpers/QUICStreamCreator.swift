@@ -12,7 +12,7 @@
 //
 //===----------------------------------------------------------------------===//
 
-import NIOCore
+public import NIOCore
 
 public struct QUICStreamInitializerParameters: Sendable {
     public var channel: any Channel

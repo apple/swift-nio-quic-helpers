@@ -12,7 +12,7 @@
 //
 //===----------------------------------------------------------------------===//
 
-import NIOCore
+public import NIOCore
 
 extension ChannelOptions.Types {
     /// Get the ID of the current QUIC stream.

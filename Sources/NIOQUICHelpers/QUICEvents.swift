@@ -12,7 +12,7 @@
 //
 //===----------------------------------------------------------------------===//
 
-import NIOCore
+public import NIOCore
 
 /// This is an inbound event that QUIC sends to inform about changes to the active path. The event is fired
 /// on the connection channel if either the `remoteAddress` changed or the path was validated. The initial
