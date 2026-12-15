@@ -16,7 +16,14 @@
 import PackageDescription
 
 let swiftSettings: [SwiftSetting] = [
-    .enableExperimentalFeature("AnyAppleOSAvailability")
+    .enableExperimentalFeature("AnyAppleOSAvailability"),
+    .enableExperimentalFeature("Lifetimes"),
+    .enableExperimentalFeature("LifetimeDependence"),
+    .enableUpcomingFeature("ExistentialAny"),
+    .enableUpcomingFeature("InferIsolatedConformances"),
+    .enableUpcomingFeature("InternalImportsByDefault"),
+    .enableUpcomingFeature("MemberImportVisibility"),
+    .enableUpcomingFeature("NonisolatedNonsendingByDefault"),
 ]
 
 let package = Package(
